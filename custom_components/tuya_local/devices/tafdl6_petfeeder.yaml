@@ -2,6 +2,9 @@ name: Pet feeder
 products:
   - id: pvq5aho6c0xsczab
     model: TA-FD-BL6
+  - id: ps9wxfltwtga7vai
+    manufacturer: LeeKooLuu
+    model: Q01
 entities:
   - entity: switch
     translation_key: flip_image
